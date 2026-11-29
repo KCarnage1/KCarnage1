@@ -8,9 +8,9 @@
 
 ## Hi, I'm KC
 
-I'm an IT undergraduate who builds web apps, desktop games and the servers behind them. I like knowing what actually happens between the code on screen and the machine keeping it online, so I learn by building something, breaking it, and working out why it broke.
+I'm an IT undergraduate who builds web apps, desktop games, native tools and the servers behind them. I like knowing what actually happens between the code on screen and the machine running it, so I learn by building something, breaking it, and working out why it broke.
 
-Right now I'm going deeper into cloud engineering: how applications get deployed, scaled and kept secure.
+**Right now:** I'm building [Nebula](https://github.com/KCarnage1/Nebula), a native Roblox launcher in Rust, and going deeper into cloud engineering: how applications get deployed, scaled and kept secure.
 
 ## What I've built
 
@@ -19,12 +19,22 @@ Right now I'm going deeper into cloud engineering: how applications get deployed
 | [Jiran Connect](https://github.com/KCarnage1/jiran-connect) ([live demo](https://kcarnage1.github.io/jiran-connect/)) | Privacy-first, Arabic and English community platform for the UAE. Built for a hackathon I traveled to. Row-level security on every table | Next.js, TypeScript, Supabase |
 | [Nebula](https://github.com/KCarnage1/Nebula) | A fast, native Roblox launcher: FastFlag manager, FPS unlocker, server browser, multiple accounts and crash-safe rollback. Independent, not affiliated with Roblox | Rust, egui |
 | [Five Nights at Zayed's](https://github.com/KCarnage1/FiveNightsAtZayeds) | Desktop horror game with online co-op over WebRTC, for Windows and macOS | Electron, JavaScript |
+
+<details>
+<summary>Smaller builds and mods</summary>
+
+<br>
+
+| Project | What it does | Built with |
+| --- | --- | --- |
 | [Cloud Task Manager](https://github.com/KCarnage1/cloud-task-manager) | Accounts, a three-column board and a status history; hashed passwords, rate limiting and per-user access | Java, JavaScript |
 | [Cloud Backup Tool](https://github.com/KCarnage1/cloud-backup-tool) | Watches a folder, compresses what changed, uploads with retries and restores with checksums | Python |
 | [Server Monitoring Dashboard](https://github.com/KCarnage1/server-monitoring-dashboard) | Live CPU, memory, disk and network charts in the browser | Python, JavaScript |
 | [Library Management System](https://github.com/KCarnage1/library-management-system) | Command-line library desk, written in Java and again in C++ to compare the two | Java, C++ |
 | [UltraNiko Updated](https://github.com/KCarnage1/UltraNiko-Updated) | A recode of an old ULTRAKILL mod, with full credit to the original authors | ULTRAKILL modding |
-| [My Persona Portfolio](https://github.com/KCarnage1/My-Persona-Portfolio) | The site above: Persona 5, Persona 5 Royal and Persona 3 Reload looks you can switch between, in plain HTML, CSS and JavaScript, with a music player | JavaScript |
+| [My Persona Portfolio](https://github.com/KCarnage1/My-Persona-Portfolio) | My portfolio site: Persona 5, Persona 5 Royal and Persona 3 Reload looks you can switch between, in plain HTML, CSS and JavaScript, with a music player | JavaScript |
+
+</details>
 
 ## What I use
 
@@ -42,6 +52,7 @@ Right now I'm going deeper into cloud engineering: how applications get deployed
 - Testing code against the things that go wrong: broken storage, bad input, a second user poking at the first one's data
 - Writing the same program in two languages (Java and C++) and what changes
 - Keeping small web apps secure without a framework doing it for you
+- Writing a native Windows app in Rust, and making it recover when a launch goes wrong
 
 ## Outside code
 
