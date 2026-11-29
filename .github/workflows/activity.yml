@@ -1,0 +1,30 @@
+name: activity
+
+on:
+  schedule:
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Refresh the activity list
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/update_activity.py
+      - name: Commit if it changed
+        run: |
+          if git diff --quiet; then
+            echo "nothing to commit"
+          else
+            git config user.name "KCarnage"
+            git config user.email "rajesholbis@gmail.com"
+            git add README.md
+            git commit -m "Refresh latest activity"
+            git push
+          fi
