@@ -24,7 +24,7 @@ jobs:
           else
             git config user.name "KCarnage"
             git config user.email "rajesholbis@gmail.com"
-            git add README.md
+            git add README.md assets/stats.svg assets/languages.svg
             git commit -m "Refresh latest activity"
             git push
           fi

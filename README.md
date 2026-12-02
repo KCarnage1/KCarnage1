@@ -58,15 +58,19 @@ I'm an IT undergraduate who builds web apps, desktop games, native tools and the
 
 <h2 align="center"><img src="https://raw.githubusercontent.com/KCarnage1/KCarnage1/main/assets/headers/activity.png" alt="Activity" width="100%"></h2>
 
-**Latest pushes** (refreshed daily by a small GitHub Action):
+**Latest pushes** (refreshed daily by a small GitHub Action, along with the two cards below):
 
 <!-- ACTIVITY:START -->
-- Nothing pushed to my public repos recently. The projects above are the best place to look.
+- **[My-Persona-Portfolio](https://github.com/KCarnage1/My-Persona-Portfolio)** · Remove all code comments from the site's CSS, JS and tests · Nov 30
+- **[My-Persona-Portfolio](https://github.com/KCarnage1/My-Persona-Portfolio)** · Tidy code comments: plain section labels, shorter explanations, no plan… · Nov 30
+- **[My-Persona-Portfolio](https://github.com/KCarnage1/My-Persona-Portfolio)** · Update style.css · Nov 30
+- **[My-Persona-Portfolio](https://github.com/KCarnage1/My-Persona-Portfolio)** · Add test suite (smoke, axe, perf) and a site-checks workflow · Nov 29
+- **[Nebula](https://github.com/KCarnage1/Nebula)** · Website: scroll reveal, FAQ slide, theme crossfade, press feedback · Nov 27
 <!-- ACTIVITY:END -->
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=KCarnage1&show_icons=true&hide_border=true&bg_color=04122f&title_color=8cc4ff&text_color=eaf4ff&icon_color=2160f0&ring_color=2160f0&cache_seconds=86400" alt="GitHub stats for KCarnage1: stars, commits, pull requests and issues" width="49%">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KCarnage1&layout=compact&hide_border=true&bg_color=04122f&title_color=8cc4ff&text_color=eaf4ff&cache_seconds=86400" alt="Most used languages on GitHub for KCarnage1" width="49%">
+  <img src="https://raw.githubusercontent.com/KCarnage1/KCarnage1/main/assets/stats.svg" alt="GitHub at a glance: public repositories, languages and amount of code" width="49%">
+  <img src="https://raw.githubusercontent.com/KCarnage1/KCarnage1/main/assets/languages.svg" alt="Most used languages across my public repositories" width="49%">
 </p>
 
 ## Outside code
