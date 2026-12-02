@@ -61,11 +61,11 @@ I'm an IT undergraduate who builds web apps, desktop games, native tools and the
 **Latest pushes** (refreshed daily by a small GitHub Action, along with the two cards below):
 
 <!-- ACTIVITY:START -->
-- **[My-Persona-Portfolio](https://github.com/KCarnage1/My-Persona-Portfolio)** · Remove all code comments from the site's CSS, JS and tests · Nov 30
-- **[My-Persona-Portfolio](https://github.com/KCarnage1/My-Persona-Portfolio)** · Tidy code comments: plain section labels, shorter explanations, no plan… · Nov 30
-- **[My-Persona-Portfolio](https://github.com/KCarnage1/My-Persona-Portfolio)** · Update style.css · Nov 30
+- **[Five-Nights-At-Zayed-2](https://github.com/KCarnage1/Five-Nights-At-Zayed-2)** · Update · Nov 30
+- **[FiveNightsAtZayeds](https://github.com/KCarnage1/FiveNightsAtZayeds)** · Update · Nov 30
 - **[My-Persona-Portfolio](https://github.com/KCarnage1/My-Persona-Portfolio)** · Add test suite (smoke, axe, perf) and a site-checks workflow · Nov 29
-- **[Nebula](https://github.com/KCarnage1/Nebula)** · Website: scroll reveal, FAQ slide, theme crossfade, press feedback · Nov 27
+- **[My-Persona-Portfolio](https://github.com/KCarnage1/My-Persona-Portfolio)** · Update style.css · Nov 30
+- **[My-Persona-Portfolio](https://github.com/KCarnage1/My-Persona-Portfolio)** · Remove all code comments from the site's CSS, JS and tests · Nov 30
 <!-- ACTIVITY:END -->
 
 <p align="center">
