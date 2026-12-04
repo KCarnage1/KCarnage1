@@ -61,11 +61,11 @@ I'm an IT undergraduate who builds web apps, desktop games, native tools and the
 **Latest pushes** (refreshed daily by a small GitHub Action, along with the two cards below):
 
 <!-- ACTIVITY:START -->
-- **[Five-Nights-At-Zayed-2](https://github.com/KCarnage1/Five-Nights-At-Zayed-2)** · Update · Nov 30
-- **[FiveNightsAtZayeds](https://github.com/KCarnage1/FiveNightsAtZayeds)** · Update · Nov 30
-- **[My-Persona-Portfolio](https://github.com/KCarnage1/My-Persona-Portfolio)** · Add test suite (smoke, axe, perf) and a site-checks workflow · Nov 29
-- **[My-Persona-Portfolio](https://github.com/KCarnage1/My-Persona-Portfolio)** · Update style.css · Nov 30
-- **[My-Persona-Portfolio](https://github.com/KCarnage1/My-Persona-Portfolio)** · Remove all code comments from the site's CSS, JS and tests · Nov 30
+- **[rakuyomi](https://github.com/KCarnage1/rakuyomi)** · fix: address review on Discord status · Dec 02
+- **[FiveNightsAtZayeds](https://github.com/KCarnage1/FiveNightsAtZayeds)** · Update · Dec 02
+- **[My-Persona-Portfolio](https://github.com/KCarnage1/My-Persona-Portfolio)** · New profile picture · Dec 02
+- **[Five-Nights-At-Zayed-2](https://github.com/KCarnage1/Five-Nights-At-Zayed-2)** · Update · Dec 02
+- **[rakuyomi](https://github.com/KCarnage1/rakuyomi)** · fix: install each outdated source once in update all · Dec 02
 <!-- ACTIVITY:END -->
 
 <p align="center">
