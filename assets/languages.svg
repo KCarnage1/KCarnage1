@@ -6,10 +6,10 @@
   <text x="16" y="24" fill="#8cc4ff" font-family="Impact, 'Arial Narrow Bold', 'Arial Black', Arial, sans-serif" font-size="17" letter-spacing="1.5">MOST USED LANGUAGES</text>
   <text x="16" y="70" fill="#eaf4ff" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">JavaScript</text>
   <rect x="110" y="58" width="89" height="14" fill="#2160f0"/>
-  <text x="207" y="70" fill="#aac0e2" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">42.2%</text>
+  <text x="207" y="70" fill="#aac0e2" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">42.3%</text>
   <text x="16" y="96" fill="#eaf4ff" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">Rust</text>
   <rect x="110" y="84" width="44" height="14" fill="#4a8bff"/>
-  <text x="162" y="96" fill="#aac0e2" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">21.0%</text>
+  <text x="162" y="96" fill="#aac0e2" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">20.9%</text>
   <text x="16" y="122" fill="#eaf4ff" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">TypeScript</text>
   <rect x="110" y="110" width="32" height="14" fill="#6fb0ff"/>
   <text x="150" y="122" fill="#aac0e2" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">15.4%</text>
@@ -18,7 +18,7 @@
   <text x="133" y="148" fill="#aac0e2" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">7.3%</text>
   <text x="16" y="174" fill="#eaf4ff" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">Java</text>
   <rect x="110" y="162" width="9" height="14" fill="#5ce1ff"/>
-  <text x="127" y="174" fill="#aac0e2" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">4.2%</text>
+  <text x="127" y="174" fill="#aac0e2" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">4.1%</text>
   <text x="16" y="200" fill="#eaf4ff" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">Python</text>
   <rect x="110" y="188" width="8" height="14" fill="#a9d8ff"/>
   <text x="126" y="200" fill="#aac0e2" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">3.9%</text>
