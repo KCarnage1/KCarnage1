@@ -13,6 +13,8 @@ import urllib.request
 from datetime import datetime, timezone
 from html import escape
 
+import bg
+
 USER = "KCarnage1"
 SELF = f"{USER}/{USER}"
 START, END = "<!-- ACTIVITY:START -->", "<!-- ACTIVITY:END -->"
@@ -71,19 +73,18 @@ def lines(events):
 
 FONT = "Impact, 'Arial Narrow Bold', 'Arial Black', Arial, sans-serif"
 BODY = "'Segoe UI', Helvetica, Arial, sans-serif"
-ANIM = ("@keyframes grow{from{transform:scaleX(0)}}@keyframes rise{from{opacity:0;transform:translateY(6px)}}"
-        ".bar{transform-box:fill-box;transform-origin:left;animation:grow 1.1s cubic-bezier(.2,.8,.2,1) both}"
-        ".num{animation:rise .8s ease-out both}@media (prefers-reduced-motion: reduce){*{animation:none!important}}")
 SHADES = ["#2160f0", "#4a8bff", "#6fb0ff", "#8cc4ff", "#5ce1ff", "#a9d8ff"]
 
 
 def card(width, height, title, label, inner):
+    d, c, b = bg.scene(width - 6, height - 6, base=False, shards=6, seed=width + height, strength=.9)   # a moving wallpaper behind the numbers
     return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="{escape(label)}">\n'
             f'  <title>{escape(label)}</title>\n'
-            f'  <style>{ANIM}</style>\n'
             f'  <rect x="6" y="6" width="{width - 6}" height="{height - 6}" fill="#2160f0"/>\n'
             f'  <rect x="0" y="0" width="{width - 6}" height="{height - 6}" fill="#04122f"/>\n'
-            f'  <rect x="0" y="0" width="{width - 6}" height="34" fill="#071a3d"/>\n'
+            f'  <defs>{d}<clipPath id="cc"><rect width="{width - 6}" height="{height - 6}"/></clipPath></defs><style>{c}</style>\n'
+            f'  <g clip-path="url(#cc)">{b}</g>\n'
+            f'  <rect x="0" y="0" width="{width - 6}" height="34" fill="#071a3d" fill-opacity=".85"/>\n'
             f'  <text x="16" y="24" fill="#8cc4ff" font-family="{FONT}" font-size="17" letter-spacing="1.5">{escape(title.upper())}</text>\n'
             f'{inner}</svg>\n')
 
@@ -100,8 +101,8 @@ def stats_svg(repos):
     inner = ""
     for i, (big, small) in enumerate(items):
         x = 16 + i * 118
-        inner += (f'  <text class="num" style="animation-delay:{i * .2:.1f}s" x="{x}" y="92" fill="#eaf4ff" font-family="{FONT}" font-size="31">{escape(big)}</text>\n'
-                  f'  <text class="num" style="animation-delay:{i * .2 + .1:.1f}s" x="{x}" y="116" fill="#aac0e2" font-family="{BODY}" font-size="13" font-weight="600">{escape(small)}</text>\n')
+        inner += (f'  <text x="{x}" y="92" fill="#eaf4ff" font-family="{FONT}" font-size="31">{escape(big)}</text>\n'
+                  f'  <text x="{x}" y="116" fill="#aac0e2" font-family="{BODY}" font-size="13" font-weight="600">{escape(small)}</text>\n')
     pushed = max((r.get("pushed_at") or "" for r in mine), default="")
     if pushed:
         d = datetime.fromisoformat(pushed.replace("Z", "+00:00")).strftime("%b %d, %Y")
@@ -125,8 +126,8 @@ def languages_svg(repos):
         pct = n * 100 / total
         w = max(3, round(pct / 100 * 210))
         inner += (f'  <text x="16" y="{y + 12}" fill="#eaf4ff" font-family="{BODY}" font-size="13" font-weight="600">{escape(name)}</text>\n'
-                  f'  <rect class="bar" style="animation-delay:{i * .12:.2f}s" x="110" y="{y}" width="{w}" height="14" fill="{SHADES[i % len(SHADES)]}"/>\n'
-                  f'  <text class="num" style="animation-delay:{i * .12 + .6:.2f}s" x="{110 + w + 8}" y="{y + 12}" fill="#aac0e2" font-family="{BODY}" font-size="12">{pct:.1f}%</text>\n')
+                  f'  <rect x="110" y="{y}" width="{w}" height="14" fill="{SHADES[i % len(SHADES)]}"/>\n'
+                  f'  <text x="{110 + w + 8}" y="{y + 12}" fill="#aac0e2" font-family="{BODY}" font-size="12">{pct:.1f}%</text>\n')
     label = "Most used languages: " + ", ".join(f"{n} {v * 100 / total:.0f}%" for n, v in top)
     return card(400, h + 8, "Most used languages", label, inner)
 
