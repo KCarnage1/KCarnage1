@@ -6,4 +6,6 @@
   <polygon points="7,0 138,0 131,34 0,34" fill="none" stroke="#8cc4ff" stroke-opacity=".55" stroke-width="1"/>
   <g transform="translate(19 8) scale(0.75)" fill="#eaf4ff"><path d="M11.9 1.036c-.015-.986-1.26-1.41-1.874-.637L.764 12.05C-.33 13.427.65 15.455 2.409 15.455h9.579l.113 7.51c.014.985 1.259 1.408 1.873.636l9.262-11.653c1.093-1.375.113-3.403-1.645-3.403h-9.642z"/></g>
   <text x="47" y="22" fill="#eaf4ff" font-family="Impact, 'Arial Narrow Bold', 'Arial Black', Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="0.6" textLength="73" lengthAdjust="spacingAndGlyphs">SUPABASE</text>
+
+<defs><linearGradient id="sh" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".30"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><clipPath id="cl"><polygon points="7,0 138,0 131,34 0,34"/></clipPath></defs><style>@keyframes sweep{0%{transform:translateX(-40px) skewX(-18deg)}35%,100%{transform:translateX(186px) skewX(-18deg)}}.sw{transform-origin:0 0;animation:sweep 8s ease-in-out infinite}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style><g clip-path="url(#cl)"><rect class="sw" x="0" y="-4" width="22" height="46" fill="url(#sh)" style="animation-delay:7.15s"/></g>
 </svg>
