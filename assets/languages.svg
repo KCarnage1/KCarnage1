@@ -1,25 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220" role="img" aria-label="Most used languages: JavaScript 42%, Rust 21%, TypeScript 15%, CSS 7%, Java 4%, Python 4%">
   <title>Most used languages: JavaScript 42%, Rust 21%, TypeScript 15%, CSS 7%, Java 4%, Python 4%</title>
+  <style>@keyframes grow{from{transform:scaleX(0)}}@keyframes rise{from{opacity:0;transform:translateY(6px)}}.bar{transform-box:fill-box;transform-origin:left;animation:grow 1.1s cubic-bezier(.2,.8,.2,1) both}.num{animation:rise .8s ease-out both}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
   <rect x="6" y="6" width="394" height="214" fill="#2160f0"/>
   <rect x="0" y="0" width="394" height="214" fill="#04122f"/>
   <rect x="0" y="0" width="394" height="34" fill="#071a3d"/>
   <text x="16" y="24" fill="#8cc4ff" font-family="Impact, 'Arial Narrow Bold', 'Arial Black', Arial, sans-serif" font-size="17" letter-spacing="1.5">MOST USED LANGUAGES</text>
   <text x="16" y="70" fill="#eaf4ff" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">JavaScript</text>
-  <rect x="110" y="58" width="89" height="14" fill="#2160f0"/>
-  <text x="207" y="70" fill="#aac0e2" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">42.3%</text>
+  <rect class="bar" style="animation-delay:0.00s" x="110" y="58" width="89" height="14" fill="#2160f0"/>
+  <text class="num" style="animation-delay:0.60s" x="207" y="70" fill="#aac0e2" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">42.3%</text>
   <text x="16" y="96" fill="#eaf4ff" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">Rust</text>
-  <rect x="110" y="84" width="44" height="14" fill="#4a8bff"/>
-  <text x="162" y="96" fill="#aac0e2" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">20.9%</text>
+  <rect class="bar" style="animation-delay:0.12s" x="110" y="84" width="44" height="14" fill="#4a8bff"/>
+  <text class="num" style="animation-delay:0.72s" x="162" y="96" fill="#aac0e2" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">20.9%</text>
   <text x="16" y="122" fill="#eaf4ff" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">TypeScript</text>
-  <rect x="110" y="110" width="32" height="14" fill="#6fb0ff"/>
-  <text x="150" y="122" fill="#aac0e2" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">15.4%</text>
+  <rect class="bar" style="animation-delay:0.24s" x="110" y="110" width="32" height="14" fill="#6fb0ff"/>
+  <text class="num" style="animation-delay:0.84s" x="150" y="122" fill="#aac0e2" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">15.4%</text>
   <text x="16" y="148" fill="#eaf4ff" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">CSS</text>
-  <rect x="110" y="136" width="15" height="14" fill="#8cc4ff"/>
-  <text x="133" y="148" fill="#aac0e2" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">7.3%</text>
+  <rect class="bar" style="animation-delay:0.36s" x="110" y="136" width="15" height="14" fill="#8cc4ff"/>
+  <text class="num" style="animation-delay:0.96s" x="133" y="148" fill="#aac0e2" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">7.3%</text>
   <text x="16" y="174" fill="#eaf4ff" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">Java</text>
-  <rect x="110" y="162" width="9" height="14" fill="#5ce1ff"/>
-  <text x="127" y="174" fill="#aac0e2" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">4.1%</text>
+  <rect class="bar" style="animation-delay:0.48s" x="110" y="162" width="9" height="14" fill="#5ce1ff"/>
+  <text class="num" style="animation-delay:1.08s" x="127" y="174" fill="#aac0e2" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">4.1%</text>
   <text x="16" y="200" fill="#eaf4ff" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">Python</text>
-  <rect x="110" y="188" width="8" height="14" fill="#a9d8ff"/>
-  <text x="126" y="200" fill="#aac0e2" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">3.9%</text>
+  <rect class="bar" style="animation-delay:0.60s" x="110" y="188" width="8" height="14" fill="#a9d8ff"/>
+  <text class="num" style="animation-delay:1.20s" x="126" y="200" fill="#aac0e2" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">3.9%</text>
 </svg>
